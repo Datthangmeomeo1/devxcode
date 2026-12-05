@@ -49,6 +49,7 @@
             background-color: var(--bg-dark);
             color: #e2e8f0;
             overflow-x: hidden;
+            selection-background-color: rgba(0, 245, 212, 0.3);
         }
 
         ::selection {
@@ -194,7 +195,7 @@
         </div>
 
         <!-- Skip Button -->
-        <button id="skip-intro-btn" type="button" class="absolute bottom-8 right-8 z-20 font-mono text-xs text-slate-400 hover:text-neonCyan border border-slate-700/80 hover:border-neonCyan/60 px-3.5 py-1.5 rounded-lg bg-black/40 backdrop-blur-md transition">
+        <button id="skip-intro-btn" class="absolute bottom-8 right-8 z-20 font-mono text-xs text-slate-400 hover:text-neonCyan border border-slate-700/80 hover:border-neonCyan/60 px-3.5 py-1.5 rounded-lg bg-black/40 backdrop-blur-md transition">
             [SKIP_INTRO] &raquo;
         </button>
     </div>
@@ -370,11 +371,11 @@
                 <div>
                     <div class="flex items-center justify-between font-mono text-xs text-neonCyan mb-3">
                         <span>[NODE_INSPECTOR]</span>
-                        <span id="skill-level-badge" class="px-2 py-0.5 rounded bg-neonCyan/10 border border-neonCyan/30">CORE // 95%</span>
+                        <span id="skill-level-badge" class="px-2 py-0.5 rounded bg-neonCyan/10 border border-neonCyan/30">CORE</span>
                     </div>
-                    <h3 id="skill-title" class="text-2xl font-bold text-white mb-2">Python</h3>
+                    <h3 id="skill-title" class="text-2xl font-bold text-white mb-2">Python Ecosystem</h3>
                     <p id="skill-desc" class="text-sm text-slate-300 leading-relaxed mb-5">
-                        Xây dựng công cụ tự động hóa hiệu năng cao, xử lý bất đồng bộ (asyncio), web scraping, API backends và pipeline xử lý dữ liệu.
+                        Xây dựng công cụ tự động hóa hiệu năng cao, xử lý bất đồng bộ (asyncio), web scraping, API backends và xử lý dữ liệu/media.
                     </p>
 
                     <!-- Skill Tag Pills for Quick Click/Tap -->
@@ -384,4 +385,933 @@
                     </div>
                 </div>
 
-              
+                <div class="mt-6 pt-4 border-t border-white/10">
+                    <div class="flex justify-between font-mono text-xs mb-1.5">
+                        <span class="text-slate-400">Proficiency / Deployment</span>
+                        <span id="skill-percent" class="text-neonCyan font-bold">95%</span>
+                    </div>
+                    <div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden">
+                        <div id="skill-bar" class="h-full bg-gradient-to-r from-neonCyan to-neonPurple rounded-full transition-all duration-500" style="width: 95%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. TIMELINE / DEVELOPMENT JOURNEY
+    ====================================================================== -->
+    <section id="timeline" class="relative py-20 px-4 sm:px-6 max-w-5xl mx-auto">
+        <div class="flex items-center gap-3 mb-12 reveal">
+            <span class="font-mono text-neonCyan text-sm">03.</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Hành Trình Phát Triển</h2>
+            <div class="h-px flex-1 bg-gradient-to-r from-neonGreen/40 to-transparent"></div>
+        </div>
+
+        <div class="relative pl-6 sm:pl-10 border-l-2 border-slate-800 space-y-10">
+            <!-- Stage 1 -->
+            <div class="relative reveal">
+                <span class="absolute -left-[33px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-[#05050a] border-2 border-neonCyan shadow-[0_0_12px_#00f5d4]"></span>
+                <div class="cyber-card rounded-2xl p-6 sm:p-7">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-neonCyan/10 text-neonCyan border border-neonCyan/30">
+                            GIAI ĐOẠN 01 // FOUNDATION
+                        </span>
+                        <span class="font-mono text-xs text-slate-400">OS &amp; Networking Roots</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Khởi đầu vọc vạch hệ thống, mod OS &amp; mạng máy tính</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Tìm hiểu cách hệ điều hành vận hành từ tầng sâu: tinh chỉnh kernel, mod giao diện/hiệu năng OS, cấu hình TCP/IP, DNS, firewall và làm quen với môi trường dòng lệnh Linux.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Stage 2 -->
+            <div class="relative reveal">
+                <span class="absolute -left-[33px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-[#05050a] border-2 border-neonPurple shadow-[0_0_12px_#9b5de5]"></span>
+                <div class="cyber-card rounded-2xl p-6 sm:p-7">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-neonPurple/15 text-purple-300 border border-neonPurple/40">
+                            GIAI ĐOẠN 02 // AUTOMATION &amp; BOTS
+                        </span>
+                        <span class="font-mono text-xs text-slate-400">Python &amp; Media Pipelines</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Tự động hóa với Python, xây dựng Discord Bots &amp; công cụ xử lý media</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Phát triển các Discord Bot đa chức năng với <code class="text-neonCyan font-mono">Discord.py</code>, tích hợp FFmpeg xử lý âm thanh/video tự động, viết script crawl dữ liệu và tối ưu hóa quy trình làm việc hàng ngày.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Stage 3 -->
+            <div class="relative reveal">
+                <span class="absolute -left-[33px] sm:-left-[49px] top-1.5 w-4 h-4 rounded-full bg-[#05050a] border-2 border-neonGreen shadow-[0_0_12px_#39ff14]"></span>
+                <div class="cyber-card rounded-2xl p-6 sm:p-7">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                        <span class="font-mono text-xs font-bold px-3 py-1 rounded-full bg-neonGreen/10 text-neonGreen border border-neonGreen/30">
+                            GIAI ĐOẠN 03 // SELF-HOSTING &amp; FULL-STACK
+                        </span>
+                        <span class="font-mono text-xs text-slate-400">24/7 Cloud &amp; Homelab Infra</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Self-hosting Docker, triển khai Web App &amp; hạ tầng 24/7</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">
+                        Đóng gói toàn bộ dịch vụ bằng Docker &amp; Docker Compose, cấu hình Nginx/Cloudflare Tunnel, triển khai Full-Stack Web App và duy trì hệ thống máy chủ hoạt động ổn định 24/7.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         6. INTERACTIVE TERMINAL (devx@system:~$)
+    ====================================================================== -->
+    <section id="terminal-sec" class="relative py-20 px-4 sm:px-6 max-w-5xl mx-auto">
+        <div class="flex items-center gap-3 mb-4 reveal">
+            <span class="font-mono text-neonCyan text-sm">04.</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Interactive System Shell</h2>
+            <div class="h-px flex-1 bg-gradient-to-r from-neonCyan/40 to-transparent"></div>
+        </div>
+        <p class="font-mono text-xs sm:text-sm text-slate-400 mb-6 reveal">
+            &gt; Gõ lệnh trực tiếp vào terminal bên dưới (thử: <span class="text-neonCyan">help</span>, <span class="text-neonCyan">whoami</span>, <span class="text-neonCyan">skills</span>, <span class="text-neonCyan">social</span>, <span class="text-neonCyan">clear</span>)
+        </p>
+
+        <div class="cyber-card rounded-2xl overflow-hidden border border-slate-700/80 shadow-[0_20px_60px_rgba(0,0,0,0.8)] reveal">
+            <!-- Terminal Header Bar -->
+            <div class="bg-[#0b0d17] px-4 py-3 border-b border-white/10 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <span class="w-3 h-3 rounded-full bg-rose-500/90"></span>
+                    <span class="w-3 h-3 rounded-full bg-amber-400/90"></span>
+                    <span class="w-3 h-3 rounded-full bg-emerald-500/90"></span>
+                    <span class="ml-2 font-mono text-xs text-slate-400">bash — devx@system: ~</span>
+                </div>
+                <div class="flex items-center gap-2 font-mono text-[11px] text-neonGreen">
+                    <span class="w-2 h-2 rounded-full bg-neonGreen animate-pulse"></span>
+                    <span>ONLINE / READY</span>
+                </div>
+            </div>
+
+            <!-- Terminal Output Body -->
+            <div id="terminal-body" class="p-5 sm:p-6 font-mono text-xs sm:text-sm h-[360px] overflow-y-auto space-y-2.5 bg-[#06070d]/95 cursor-text" onclick="document.getElementById('terminal-input').focus()">
+                <div id="terminal-history" class="space-y-2.5"></div>
+
+                <!-- Interactive Input Line -->
+                <div id="terminal-input-line" class="hidden items-center gap-2 pt-1">
+                    <span class="text-neonGreen font-bold shrink-0">devx@system:~$</span>
+                    <input
+                        id="terminal-input"
+                        type="text"
+                        autocomplete="off"
+                        spellcheck="false"
+                        placeholder="nhập lệnh (vd: help)..."
+                        class="bg-transparent border-none outline-none text-white font-mono text-xs sm:text-sm w-full caret-neonCyan"
+                    />
+                </div>
+            </div>
+
+            <!-- Quick Command Chips for Mobile/Touch Convenience -->
+            <div class="bg-[#090b14] px-4 py-2.5 border-t border-white/5 flex flex-wrap items-center gap-2 font-mono text-xs">
+                <span class="text-slate-500 text-[11px]">Quick cmds:</span>
+                <button type="button" onclick="runTerminalCommand('help')" class="px-2.5 py-1 rounded bg-white/5 hover:bg-neonCyan/20 text-neonCyan border border-white/10 transition">help</button>
+                <button type="button" onclick="runTerminalCommand('whoami')" class="px-2.5 py-1 rounded bg-white/5 hover:bg-neonCyan/20 text-slate-300 hover:text-white border border-white/10 transition">whoami</button>
+                <button type="button" onclick="runTerminalCommand('skills')" class="px-2.5 py-1 rounded bg-white/5 hover:bg-neonCyan/20 text-slate-300 hover:text-white border border-white/10 transition">skills</button>
+                <button type="button" onclick="runTerminalCommand('social')" class="px-2.5 py-1 rounded bg-white/5 hover:bg-neonCyan/20 text-slate-300 hover:text-white border border-white/10 transition">social</button>
+                <button type="button" onclick="runTerminalCommand('clear')" class="px-2.5 py-1 rounded bg-white/5 hover:bg-rose-500/20 text-rose-400 border border-white/10 transition">clear</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         7. CALL TO ACTION & SOCIAL LINKS ("Let's Build Something")
+    ====================================================================== -->
+    <section id="connect" class="relative py-24 px-4 sm:px-6 max-w-5xl mx-auto text-center">
+        <!-- Particle Burst Canvas for CTA Hover/Click -->
+        <canvas id="cta-particle-canvas" class="fixed inset-0 pointer-events-none z-40"></canvas>
+
+        <div class="cyber-card rounded-3xl p-8 sm:p-14 relative overflow-hidden reveal">
+            <div class="absolute inset-0 bg-gradient-to-br from-neonCyan/[0.06] via-transparent to-neonPurple/[0.08] pointer-events-none"></div>
+
+            <span class="inline-block font-mono text-xs text-neonCyan tracking-widest uppercase mb-3">
+                // READY FOR DEPLOYMENT
+            </span>
+
+            <h2 class="text-3xl sm:text-5xl font-extrabold text-white mb-4 tracking-tight">
+                Let's Build Something <span class="text-neonCyan glow-cyan">Epic.</span>
+            </h2>
+
+            <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto mb-8 leading-relaxed">
+                Cần tối ưu hệ thống, tự động hóa quy trình bằng Python, xây dựng Discord Bot riêng hoặc triển khai Web App? Kết nối ngay với <span class="font-mono text-neonCyan">_devx.code</span>.
+            </p>
+
+            <!-- Interactive Particle Burst CTA Button -->
+            <div class="flex justify-center mb-10">
+                <button
+                    id="lets-build-btn"
+                    type="button"
+                    class="cta-btn px-8 py-4 rounded-2xl font-mono text-sm sm:text-base font-bold text-white flex items-center gap-3 cursor-pointer relative overflow-hidden"
+                >
+                    <i class="fa-solid fa-bolt text-neonCyan"></i>
+                    <span>Let's Build Something</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-300"></i>
+                </button>
+            </div>
+
+            <!-- Social & Bio Links -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto font-mono text-xs sm:text-sm">
+                <!-- cutes.lol/devxz -->
+                <a href="https://cutes.lol/devxz" target="_blank" rel="noopener noreferrer"
+                   class="group p-4 rounded-xl bg-white/[0.03] hover:bg-neonCyan/10 border border-white/10 hover:border-neonCyan/50 transition flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-link text-neonCyan text-base"></i>
+                        <div class="text-left">
+                            <div class="text-white font-bold group-hover:text-neonCyan transition">Bio Hub</div>
+                            <div class="text-slate-400 text-xs">cutes.lol/devxz</div>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-chevron-right text-slate-600 group-hover:text-neonCyan transition"></i>
+                </a>
+
+                <!-- TikTok -->
+                <a href="https://www.tiktok.com/@_devx.code" target="_blank" rel="noopener noreferrer"
+                   class="group p-4 rounded-xl bg-white/[0.03] hover:bg-neonPurple/10 border border-white/10 hover:border-neonPurple/50 transition flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-brands fa-tiktok text-neonPurple text-base"></i>
+                        <div class="text-left">
+                            <div class="text-white font-bold group-hover:text-purple-300 transition">TikTok</div>
+                            <div class="text-slate-400 text-xs">@_devx.code</div>
+                        </div>
+                    </div>
+                    <i class="fa-solid fa-chevron-right text-slate-600 group-hover:text-neonPurple transition"></i>
+                </a>
+
+                <!-- GitHub / Discord -->
+                <button type="button" onclick="copyDiscordHandle()"
+                   class="group p-4 rounded-xl bg-white/[0.03] hover:bg-neonGreen/10 border border-white/10 hover:border-neonGreen/50 transition flex items-center justify-between text-left w-full">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-brands fa-discord text-neonGreen text-base"></i>
+                        <div>
+                            <div class="text-white font-bold group-hover:text-neonGreen transition">Discord</div>
+                            <div class="text-slate-400 text-xs">_devx.code (Click copy)</div>
+                        </div>
+                    </div>
+                    <i class="fa-regular fa-copy text-slate-600 group-hover:text-neonGreen transition"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         FOOTER
+    ====================================================================== -->
+    <footer class="border-t border-white/5 py-8 px-4 text-center font-mono text-xs text-slate-500">
+        <p>&copy; 2026 <span class="text-slate-300">Devx</span> (<span class="text-neonCyan">_devx.code</span>). Engineered with HTML5 Canvas, Tailwind &amp; Vanilla JS.</p>
+    </footer>
+
+    <!-- =====================================================================
+         JAVASCRIPT ENGINE (CANVAS ANIMATIONS + INTERACTIVE TERMINAL)
+    ====================================================================== -->
+    <script>
+        /**
+         * Utility: Custom Toast Notification (Replaces alert())
+         */
+        function showToast(msg) {
+            const toastBox = document.getElementById('toast-box');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.textContent = msg;
+            toastBox.classList.remove('translate-y-24', 'opacity-0');
+            clearTimeout(window.__toastTimer);
+            window.__toastTimer = setTimeout(() => {
+                toastBox.classList.add('translate-y-24', 'opacity-0');
+            }, 2800);
+        }
+
+        function copyDiscordHandle() {
+            const tempInput = document.createElement('input');
+            tempInput.value = '_devx.code';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast('Đã copy Discord handle: _devx.code');
+        }
+
+        /* =====================================================================
+           1. INTRO PARTICLE BURST / GALAXY VORTEX -> CONVERGE TO "Devx"
+        ===================================================================== */
+        (function initIntro() {
+            const overlay = document.getElementById('intro-overlay');
+            const canvas = document.getElementById('intro-canvas');
+            const ctx = canvas.getContext('2d');
+            const bootPercent = document.getElementById('boot-percent');
+            const bootLine = document.getElementById('intro-boot');
+            const titleBox = document.getElementById('intro-title-box');
+            const skipBtn = document.getElementById('skip-intro-btn');
+
+            let w, h, cx, cy;
+            let particles = [];
+            let animId;
+            let startTime = performance.now();
+            let finished = false;
+
+            function resize() {
+                w = canvas.width = window.innerWidth;
+                h = canvas.height = window.innerHeight;
+                cx = w / 2;
+                cy = h / 2;
+            }
+            resize();
+            window.addEventListener('resize', resize);
+
+            const colors = ['#00f5d4', '#39ff14', '#9b5de5', '#ffffff'];
+            const count = Math.min(260, Math.floor((w * h) / 4500));
+
+            for (let i = 0; i < count; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const radius = 15 + Math.random() * Math.max(w, h) * 0.55;
+                particles.push({
+                    angle,
+                    radius,
+                    targetRadius: 0,
+                    speed: 0.015 + Math.random() * 0.035,
+                    size: 1.2 + Math.random() * 2.4,
+                    color: colors[i % colors.length],
+                    burstSpeed: 2 + Math.random() * 6
+                });
+            }
+
+            function closeIntro() {
+                if (finished) return;
+                finished = true;
+                overlay.style.opacity = '0';
+                setTimeout(() => {
+                    overlay.style.display = 'none';
+                    cancelAnimationFrame(animId);
+                }, 900);
+            }
+
+            skipBtn.addEventListener('click', closeIntro);
+
+            function renderIntro(now) {
+                if (finished) return;
+                const elapsed = (now - startTime) / 1000; // seconds
+
+                ctx.fillStyle = 'rgba(5, 5, 10, 0.22)';
+                ctx.fillRect(0, 0, w, h);
+
+                // Phase 1 (0 -> 1.4s): Galaxy Spiral & Expansion
+                // Phase 2 (1.4 -> 2.6s): Converge to Center & Reveal "Devx"
+                // Phase 3 (3.4s+): Fade out to main portfolio
+                const pct = Math.min(100, Math.floor((elapsed / 2.2) * 100));
+                bootPercent.textContent = pct + '%';
+
+                if (elapsed > 1.5) {
+                    bootLine.style.opacity = '0';
+                    titleBox.style.opacity = '1';
+                    titleBox.style.transform = 'scale(1)';
+                }
+
+                for (let p of particles) {
+                    if (elapsed < 1.35) {
+                        // Spiral vortex outward
+                        p.angle += p.speed;
+                        p.radius += p.burstSpeed * 0.45;
+                    } else {
+                        // Converge rapidly toward center glow
+                        p.angle += p.speed * 2.2;
+                        p.radius *= 0.91;
+                    }
+
+                    const x = cx + Math.cos(p.angle) * p.radius;
+                    const y = cy + Math.sin(p.angle) * p.radius;
+
+                    ctx.beginPath();
+                    ctx.arc(x, y, p.size, 0, Math.PI * 2);
+                    ctx.fillStyle = p.color;
+                    ctx.shadowBlur = 10;
+                    ctx.shadowColor = p.color;
+                    ctx.fill();
+                    ctx.shadowBlur = 0;
+                }
+
+                if (elapsed > 3.4) {
+                    closeIntro();
+                    return;
+                }
+
+                animId = requestAnimationFrame(renderIntro);
+            }
+
+            animId = requestAnimationFrame(renderIntro);
+        })();
+
+        /* =====================================================================
+           2. HERO INTERACTIVE 3D PARTICLE SPHERE / NETWORK
+        ===================================================================== */
+        (function initHeroSphere() {
+            const canvas = document.getElementById('sphere-canvas');
+            const ctx = canvas.getContext('2d');
+            let w, h, cx, cy;
+
+            function resize() {
+                const rect = canvas.parentElement.getBoundingClientRect();
+                w = canvas.width = rect.width;
+                h = canvas.height = rect.height;
+                cx = w / 2;
+                cy = h / 2;
+            }
+            resize();
+            window.addEventListener('resize', resize);
+
+            // Fibonacci Sphere Points
+            const numPoints = window.innerWidth < 640 ? 95 : 155;
+            const points = [];
+            const goldenRatio = (1 + Math.sqrt(5)) / 2;
+
+            for (let i = 0; i < numPoints; i++) {
+                const theta = (2 * Math.PI * i) / goldenRatio;
+                const phi = Math.acos(1 - (2 * (i + 0.5)) / numPoints);
+                points.push({
+                    x: Math.cos(theta) * Math.sin(phi),
+                    y: Math.sin(theta) * Math.sin(phi),
+                    z: Math.cos(phi),
+                    color: i % 5 === 0 ? '#9b5de5' : (i % 3 === 0 ? '#39ff14' : '#00f5d4')
+                });
+            }
+
+            let rotX = 0.002;
+            let rotY = 0.004;
+            let targetRotX = 0.002;
+            let targetRotY = 0.004;
+            let isDragging = false;
+            let lastX = 0, lastY = 0;
+
+            // Mouse & Touch Interaction
+            canvas.addEventListener('mousemove', (e) => {
+                if (isDragging) {
+                    const dx = e.clientX - lastX;
+                    const dy = e.clientY - lastY;
+                    targetRotY = dx * 0.0008;
+                    targetRotX = dy * 0.0008;
+                    lastX = e.clientX;
+                    lastY = e.clientY;
+                } else {
+                    const nx = (e.clientX / w - 0.5) * 0.025;
+                    const ny = (e.clientY / h - 0.5) * 0.025;
+                    targetRotY = nx;
+                    targetRotX = ny;
+                }
+            });
+
+            canvas.addEventListener('mousedown', (e) => {
+                isDragging = true;
+                lastX = e.clientX;
+                lastY = e.clientY;
+            });
+            window.addEventListener('mouseup', () => { isDragging = false; });
+
+            canvas.addEventListener('touchstart', (e) => {
+                if (e.touches.length > 0) {
+                    isDragging = true;
+                    lastX = e.touches[0].clientX;
+                    lastY = e.touches[0].clientY;
+                }
+            }, { passive: true });
+
+            canvas.addEventListener('touchmove', (e) => {
+                if (isDragging && e.touches.length > 0) {
+                    const dx = e.touches[0].clientX - lastX;
+                    const dy = e.touches[0].clientY - lastY;
+                    targetRotY = dx * 0.0012;
+                    targetRotX = dy * 0.0012;
+                    lastX = e.touches[0].clientX;
+                    lastY = e.touches[0].clientY;
+                }
+            }, { passive: true });
+
+            window.addEventListener('touchend', () => { isDragging = false; });
+
+            function rotatePoint(p, rx, ry) {
+                // Rotate Y
+                let x1 = p.x * Math.cos(ry) - p.z * Math.sin(ry);
+                let z1 = p.z * Math.cos(ry) + p.x * Math.sin(ry);
+                // Rotate X
+                let y2 = p.y * Math.cos(rx) - z1 * Math.sin(rx);
+                let z2 = z1 * Math.cos(rx) + p.y * Math.sin(rx);
+                p.x = x1;
+                p.y = y2;
+                p.z = z2;
+            }
+
+            function animateSphere() {
+                ctx.clearRect(0, 0, w, h);
+
+                rotX += (targetRotX - rotX) * 0.08;
+                rotY += (targetRotY - rotY) * 0.08;
+
+                // Keep subtle idle spin
+                if (!isDragging) {
+                    targetRotY += (0.0035 - targetRotY) * 0.01;
+                    targetRotX += (0.0012 - targetRotX) * 0.01;
+                }
+
+                const sphereRadius = Math.min(w, h) * 0.34;
+                const projected = [];
+
+                for (let p of points) {
+                    rotatePoint(p, rotX, rotY);
+                    const scale = 320 / (320 - p.z * sphereRadius * 0.55);
+                    const px = cx + p.x * sphereRadius * scale;
+                    const py = cy + p.y * sphereRadius * scale;
+                    projected.push({ px, py, z: p.z, scale, color: p.color });
+                }
+
+                // Draw connecting network lines
+                const maxDist = sphereRadius * 0.42;
+                for (let i = 0; i < projected.length; i++) {
+                    for (let j = i + 1; j < projected.length; j++) {
+                        const dx = projected[i].px - projected[j].px;
+                        const dy = projected[i].py - projected[j].py;
+                        const dist = Math.hypot(dx, dy);
+                        if (dist < maxDist) {
+                            const alpha = (1 - dist / maxDist) * 0.25 * ((projected[i].z + 1.5) / 2.5);
+                            ctx.strokeStyle = `rgba(0, 245, 212, ${Math.max(0.02, alpha)})`;
+                            ctx.lineWidth = 0.8;
+                            ctx.beginPath();
+                            ctx.moveTo(projected[i].px, projected[i].py);
+                            ctx.lineTo(projected[j].px, projected[j].py);
+                            ctx.stroke();
+                        }
+                    }
+                }
+
+                // Draw nodes
+                for (let pt of projected) {
+                    const alpha = Math.max(0.2, (pt.z + 1.3) / 2.3);
+                    ctx.beginPath();
+                    ctx.arc(pt.px, pt.py, Math.max(1.3, 2.4 * pt.scale), 0, Math.PI * 2);
+                    ctx.fillStyle = pt.color;
+                    ctx.globalAlpha = alpha;
+                    ctx.fill();
+                }
+                ctx.globalAlpha = 1;
+
+                requestAnimationFrame(animateSphere);
+            }
+            animateSphere();
+        })();
+
+        /* =====================================================================
+           3. TECH STACK PARTICLE VORTEX & SKILL INSPECTOR
+        ===================================================================== */
+        (function initTechVortex() {
+            const canvas = document.getElementById('vortex-canvas');
+            const ctx = canvas.getContext('2d');
+            let w, h, cx, cy;
+
+            const skillsData = [
+                {
+                    id: 'python',
+                    label: 'Python',
+                    badge: 'CORE // 95%',
+                    percent: 95,
+                    color: '#00f5d4',
+                    desc: 'Xây dựng công cụ tự động hóa hiệu năng cao, xử lý bất đồng bộ (asyncio), web scraping, API backends và pipeline xử lý dữ liệu.'
+                },
+                {
+                    id: 'docker',
+                    label: 'Docker',
+                    badge: 'INFRA // 90%',
+                    percent: 90,
+                    color: '#38bdf8',
+                    desc: 'Container hóa ứng dụng, triển khai multi-container với Docker Compose, tối ưu image nhẹ và quản lý mạng nội bộ cô lập.'
+                },
+                {
+                    id: 'linux',
+                    label: 'Linux',
+                    badge: 'SYSTEM // 92%',
+                    percent: 92,
+                    color: '#39ff14',
+                    desc: 'Quản trị hệ thống Ubuntu/Debian/Arch, viết Bash script tự động, cấu hình systemd services, SSH hardening và tối ưu tài nguyên.'
+                },
+                {
+                    id: 'discord',
+                    label: 'Discord.py',
+                    badge: 'BOTS // 96%',
+                    percent: 96,
+                    color: '#9b5de5',
+                    desc: 'Phát triển Discord Bot quy mô lớn, slash commands, hệ thống music/media streaming, economy, moderation và tích hợp database.'
+                },
+                {
+                    id: 'web',
+                    label: 'HTML / JS',
+                    badge: 'FRONTEND // 88%',
+                    percent: 88,
+                    color: '#f59e0b',
+                    desc: 'Thiết kế giao diện web tương tác hiện đại, HTML5 Canvas animations, Tailwind CSS, RESTful API integration và SPA dashboards.'
+                },
+                {
+                    id: 'rev',
+                    label: 'OS Modding / RE',
+                    badge: 'LOW-LEVEL // 85%',
+                    percent: 85,
+                    color: '#f43f5e',
+                    desc: 'Reverse Engineering cơ bản, phân tích gói tin mạng, tinh chỉnh hệ điều hành (OS Modding) và tối ưu hóa độ trễ hệ thống.'
+                }
+            ];
+
+            // Populate quick skill pills
+            const pillsContainer = document.getElementById('skill-pills');
+            skillsData.forEach((skill, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.textContent = skill.label;
+                btn.className = 'px-2.5 py-1 rounded-lg font-mono text-xs border border-white/15 bg-white/5 hover:border-neonCyan/60 text-slate-200 transition';
+                btn.addEventListener('click', () => selectSkill(idx));
+                pillsContainer.appendChild(btn);
+            });
+
+            function selectSkill(index) {
+                const s = skillsData[index];
+                document.getElementById('skill-title').textContent = s.label;
+                document.getElementById('skill-desc').textContent = s.desc;
+                document.getElementById('skill-badge') && (document.getElementById('skill-badge').textContent = s.badge);
+                document.getElementById('skill-level-badge').textContent = s.badge;
+                document.getElementById('skill-percent').textContent = s.percent + '%';
+                document.getElementById('skill-bar').style.width = s.percent + '%';
+                activeSkillIndex = index;
+            }
+
+            let activeSkillIndex = 0;
+
+            function resize() {
+                const rect = canvas.parentElement.getBoundingClientRect();
+                w = canvas.width = rect.width;
+                h = canvas.height = rect.height;
+                cx = w / 2;
+                cy = h / 2;
+            }
+            resize();
+            window.addEventListener('resize', resize);
+
+            // Ambient vortex dust particles
+            const dust = Array.from({ length: 110 }, (_, i) => ({
+                angle: Math.random() * Math.PI * 2,
+                radius: 30 + Math.random() * 175,
+                speed: 0.004 + Math.random() * 0.01,
+                size: 1 + Math.random() * 1.8,
+                color: i % 2 === 0 ? '#00f5d4' : '#9b5de5'
+            }));
+
+            let orbitAngle = 0;
+            let nodePositions = [];
+
+            canvas.addEventListener('mousemove', (e) => {
+                const rect = canvas.getBoundingClientRect();
+                const mx = e.clientX - rect.left;
+                const my = e.clientY - rect.top;
+
+                let hovered = false;
+                nodePositions.forEach((np, idx) => {
+                    if (Math.hypot(mx - np.x, my - np.y) < 34) {
+                        hovered = true;
+                        if (activeSkillIndex !== idx) {
+                            selectSkill(idx);
+                        }
+                    }
+                });
+                canvas.style.cursor = hovered ? 'pointer' : 'default';
+            });
+
+            canvas.addEventListener('click', (e) => {
+                const rect = canvas.getBoundingClientRect();
+                const mx = e.clientX - rect.left;
+                const my = e.clientY - rect.top;
+                nodePositions.forEach((np, idx) => {
+                    if (Math.hypot(mx - np.x, my - np.y) < 38) {
+                        selectSkill(idx);
+                    }
+                });
+            });
+
+            function renderVortex() {
+                ctx.clearRect(0, 0, w, h);
+
+                const rx = Math.min(w * 0.38, 210);
+                const ry = Math.min(h * 0.24, 110);
+
+                // Draw orbital rings
+                ctx.strokeStyle = 'rgba(0, 245, 212, 0.14)';
+                ctx.lineWidth = 1;
+                ctx.beginPath();
+                ctx.ellipse(cx, cy, rx, ry, 0, 0, Math.PI * 2);
+                ctx.stroke();
+
+                ctx.strokeStyle = 'rgba(155, 93, 229, 0.14)';
+                ctx.beginPath();
+                ctx.ellipse(cx, cy, rx * 0.68, ry * 0.68, 0, 0, Math.PI * 2);
+                ctx.stroke();
+
+                // Vortex particles
+                for (let d of dust) {
+                    d.angle += d.speed;
+                    const dx = cx + Math.cos(d.angle) * (d.radius * (rx / 180));
+                    const dy = cy + Math.sin(d.angle) * (d.radius * (ry / 180));
+                    ctx.beginPath();
+                    ctx.arc(dx, dy, d.size, 0, Math.PI * 2);
+                    ctx.fillStyle = d.color;
+                    ctx.globalAlpha = 0.55;
+                    ctx.fill();
+                }
+                ctx.globalAlpha = 1;
+
+                // Glowing Center Core
+                const grad = ctx.createRadialGradient(cx, cy, 4, cx, cy, 42);
+                grad.addColorStop(0, '#00f5d4');
+                grad.addColorStop(0.5, 'rgba(155, 93, 229, 0.45)');
+                grad.addColorStop(1, 'transparent');
+                ctx.fillStyle = grad;
+                ctx.beginPath();
+                ctx.arc(cx, cy, 42, 0, Math.PI * 2);
+                ctx.fill();
+
+                ctx.fillStyle = '#ffffff';
+                ctx.font = 'bold 12px "JetBrains Mono", monospace';
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                ctx.fillText('DEVX_CORE', cx, cy);
+
+                // Orbiting Tech Nodes
+                orbitAngle += 0.006;
+                nodePositions = [];
+
+                skillsData.forEach((skill, idx) => {
+                    const theta = orbitAngle + (idx * (Math.PI * 2)) / skillsData.length;
+                    const nx = cx + Math.cos(theta) * rx;
+                    const ny = cy + Math.sin(theta) * ry;
+                    const depthScale = 0.85 + ((Math.sin(theta) + 1) / 2) * 0.3;
+                    const isSelected = idx === activeSkillIndex;
+
+                    nodePositions.push({ x: nx, y: ny });
+
+                    // Connector beam to core
+                    ctx.strokeStyle = isSelected ? skill.color : 'rgba(255,255,255,0.08)';
+                    ctx.lineWidth = isSelected ? 1.5 : 0.8;
+                    ctx.beginPath();
+                    ctx.moveTo(cx, cy);
+                    ctx.lineTo(nx, ny);
+                    ctx.stroke();
+
+                    // Pill Badge
+                    ctx.font = `bold ${Math.round(11 * depthScale)}px "JetBrains Mono", monospace`;
+                    const textWidth = ctx.measureText(skill.label).width;
+                    const boxW = textWidth + 22;
+                    const boxH = 28 * depthScale;
+
+                    ctx.fillStyle = isSelected ? 'rgba(15, 23, 42, 0.95)' : 'rgba(10, 12, 22, 0.85)';
+                    ctx.strokeStyle = isSelected ? skill.color : 'rgba(255,255,255,0.2)';
+                    ctx.lineWidth = isSelected ? 1.8 : 1;
+
+                    ctx.beginPath();
+                    ctx.roundRect(nx - boxW / 2, ny - boxH / 2, boxW, boxH, 8);
+                    ctx.fill();
+                    ctx.stroke();
+
+                    ctx.fillStyle = isSelected ? skill.color : '#e2e8f0';
+                    ctx.fillText(skill.label, nx, ny);
+                });
+
+                requestAnimationFrame(renderVortex);
+            }
+            renderVortex();
+        })();
+
+        /* =====================================================================
+           4. INTERACTIVE TERMINAL WITH AUTO-TYPEWRITER & COMMAND PARSER
+        ===================================================================== */
+        const terminalHistory = document.getElementById('terminal-history');
+        const terminalInputLine = document.getElementById('terminal-input-line');
+        const terminalInput = document.getElementById('terminal-input');
+        const terminalBody = document.getElementById('terminal-body');
+
+        function appendLine(htmlContent) {
+            const div = document.createElement('div');
+            div.innerHTML = htmlContent;
+            terminalHistory.appendChild(div);
+            terminalBody.scrollTop = terminalBody.scrollHeight;
+        }
+
+        // Auto-boot sequence when terminal scrolls into view
+        let terminalBooted = false;
+        async function bootTerminalSequence() {
+            if (terminalBooted) return;
+            terminalBooted = true;
+
+            const bootSteps = [
+                { cmd: 'whoami --verbose', out: '<span class="text-neonCyan">User:</span> Devx (_devx.code) // Full-Stack &amp; System Tinkerer' },
+                { cmd: 'cat ./profile.status', out: '<span class="text-neonGreen">Status:</span> ONLINE / READY — 24/7 Self-Hosted Infrastructure' },
+                { cmd: 'echo "Type help for interactive commands"', out: '<span class="text-slate-400">Type <span class="text-neonCyan">help</span> for interactive commands.</span>' }
+            ];
+
+            for (const step of bootSteps) {
+                const cmdLine = document.createElement('div');
+                cmdLine.innerHTML = `<span class="text-neonGreen font-bold">devx@system:~$</span> <span class="text-white"></span>`;
+                terminalHistory.appendChild(cmdLine);
+                const textSpan = cmdLine.querySelectorAll('span')[1];
+
+                for (let i = 0; i < step.cmd.length; i++) {
+                    textSpan.textContent += step.cmd[i];
+                    await new Promise(r => setTimeout(r, 28));
+                }
+                await new Promise(r => setTimeout(r, 180));
+                appendLine(step.out);
+                await new Promise(r => setTimeout(r, 220));
+            }
+
+            terminalInputLine.classList.remove('hidden');
+            terminalInputLine.classList.add('flex');
+        }
+
+        function runTerminalCommand(rawCmd) {
+            const cmd = rawCmd.trim().toLowerCase();
+            if (!cmd) return;
+
+            appendLine(`<span class="text-neonGreen font-bold">devx@system:~$</span> <span class="text-white">${escapeHtml(rawCmd)}</span>`);
+
+            switch (cmd) {
+                case 'help':
+                    appendLine(`
+                        <div class="text-slate-300 pl-2 border-l-2 border-neonCyan/40 space-y-1">
+                            <div><span class="text-neonCyan">whoami</span>  — Hiển thị thông tin developer Devx</div>
+                            <div><span class="text-neonCyan">skills</span>  — Liệt kê tech stack &amp; công cụ sử dụng</div>
+                            <div><span class="text-neonCyan">social</span>  — Hiển thị liên kết mạng xã hội &amp; bio hub</div>
+                            <div><span class="text-neonCyan">status</span>  — Kiểm tra trạng thái hệ thống homelab</div>
+                            <div><span class="text-neonCyan">clear</span>   — Xóa màn hình terminal</div>
+                        </div>
+                    `);
+                    break;
+                case 'whoami':
+                    appendLine(`<span class="text-neonCyan">Devx (_devx.code)</span> — System &amp; Bot Developer. Đam mê tối ưu Linux, tự động hóa Python và xây dựng hệ thống 24/7.`);
+                    break;
+                case 'skills':
+                    appendLine(`<span class="text-neonPurple">[STACK]</span> Python • Docker • Linux • Discord.py • HTML5/JS/Tailwind • OS Modding &amp; Reverse Engineering`);
+                    break;
+                case 'social':
+                    appendLine(`
+                        <div class="space-y-1">
+                            <div>• Bio Hub: <a href="https://cutes.lol/devxz" target="_blank" class="text-neonCyan underline">https://cutes.lol/devxz</a></div>
+                            <div>• TikTok:  <a href="https://www.tiktok.com/@_devx.code" target="_blank" class="text-purple-300 underline">@_devx.code</a></div>
+                            <div>• Discord: <span class="text-neonGreen">_devx.code</span></div>
+                        </div>
+                    `);
+                    break;
+                case 'status':
+                    appendLine(`<span class="text-neonGreen">[OK]</span> All containers healthy | Load avg: 0.14, 0.18, 0.12 | Status: <span class="text-neonGreen font-bold">ONLINE / READY</span>`);
+                    break;
+                case 'clear':
+                    terminalHistory.innerHTML = '';
+                    break;
+                default:
+                    appendLine(`<span class="text-rose-400">bash: ${escapeHtml(cmd)}: command not found.</span> Gõ <span class="text-neonCyan">help</span> để xem danh sách lệnh.`);
+            }
+        }
+
+        function escapeHtml(str) {
+            return str.replace(/[&<>"']/g, (m) => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+            }[m]));
+        }
+
+        terminalInput.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter') {
+                runTerminalCommand(terminalInput.value);
+                terminalInput.value = '';
+            }
+        });
+
+        /* =====================================================================
+           5. CTA BUTTON PARTICLE BURST EFFECT ON HOVER & CLICK
+        ===================================================================== */
+        (function initCtaBurst() {
+            const btn = document.getElementById('lets-build-btn');
+            const canvas = document.getElementById('cta-particle-canvas');
+            const ctx = canvas.getContext('2d');
+            let w, h;
+            let sparks = [];
+
+            function resize() {
+                w = canvas.width = window.innerWidth;
+                h = canvas.height = window.innerHeight;
+            }
+            resize();
+            window.addEventListener('resize', resize);
+
+            function spawnSparks(x, y, amount) {
+                const palette = ['#00f5d4', '#39ff14', '#9b5de5', '#ffffff'];
+                for (let i = 0; i < amount; i++) {
+                    const angle = Math.random() * Math.PI * 2;
+                    const speed = 1.5 + Math.random() * 5.5;
+                    sparks.push({
+                        x, y,
+                        vx: Math.cos(angle) * speed,
+                        vy: Math.sin(angle) * speed,
+                        life: 1,
+                        decay: 0.02 + Math.random() * 0.025,
+                        size: 1.5 + Math.random() * 2.5,
+                        color: palette[Math.floor(Math.random() * palette.length)]
+                    });
+                }
+            }
+
+            btn.addEventListener('mouseenter', () => {
+                const rect = btn.getBoundingClientRect();
+                spawnSparks(rect.left + rect.width / 2, rect.top + rect.height / 2, 22);
+            });
+
+            btn.addEventListener('click', (e) => {
+                spawnSparks(e.clientX, e.clientY, 48);
+                showToast('Ping đã gửi tới _devx.code! Sẵn sàng build dự án mới.');
+            });
+
+            function loopSparks() {
+                ctx.clearRect(0, 0, w, h);
+                for (let i = sparks.length - 1; i >= 0; i--) {
+                    const s = sparks[i];
+                    s.x += s.vx;
+                    s.y += s.vy;
+                    s.vy += 0.06; // subtle gravity
+                    s.life -= s.decay;
+
+                    if (s.life <= 0) {
+                        sparks.splice(i, 1);
+                        continue;
+                    }
+
+                    ctx.globalAlpha = s.life;
+                    ctx.fillStyle = s.color;
+                    ctx.beginPath();
+                    ctx.arc(s.x, s.y, s.size, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+                ctx.globalAlpha = 1;
+                requestAnimationFrame(loopSparks);
+            }
+            loopSparks();
+        })();
+
+        /* =====================================================================
+           6. SCROLL REVEAL OBSERVER
+        ===================================================================== */
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    if (entry.target.closest('#terminal-sec')) {
+                        bootTerminalSequence();
+                    }
+                }
+            });
+        }, { threshold: 0.15 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
